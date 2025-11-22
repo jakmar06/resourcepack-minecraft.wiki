@@ -22,7 +22,7 @@ Dla przykładu zrobiłem 4 proste prefixy:
 
 ## 📂 Krok 2: Dodaj tekstury do Resource Packa
 
-1. Pobierz gotowego Resource Packa, którego wysłałem wcześniej.  
+1. Pobierz gotowego Resource Packa: https://github.com/jakmar06/resourcepack-minecraft/releases/tag/v1.0.0.  
 2. Otwórz go i przejdź do:  
    **`assets/jakubprefix/textures/prefix`**
 3. Wgraj tam swoje textury (w formacie **.png**).
