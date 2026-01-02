@@ -192,18 +192,34 @@ Teksturę umieść w dokładnie tej lokalizacji:
 
 # 2. Inne możliwe compomenty:
 
+
 2.1 Zbroja dla happy ghasta: happy_ghast_body
+
 2.2 Zbroja dla łodzika: ``nautilus_body``
+
 2.3 Zbroja dla wilka: ``wolf_body``
+
 2.4 Zbroja dla konia: ``horse_body``
+
 2.5 Zbroja dla lamy: ``llama_body``
+
 2.6 Siodło dla świni: ``pig_saddle``
+
 2.7 Siodło dla stridera: ``strider_saddle``
+
 2.8 Siodło dla wielbłąda: ``camel_saddle``
+
 2.9 Siodło dla konia: ``horse_saddle``
+
 2.10 Siodło dla osła: ``donkey_saddle``
+
 2.11 Siodło dla muła: ``mule_saddle``
+
 2.12 Siodło dla konia szkieleta: ``skeleton_horse_saddle``
+
 2.13 Siodło dla konia zombie: ``zombie_horse_saddle``
+
 2.14 Siodło dla łodzika: ``nautilus_saddle``
+
 2.15 Siodło dla zombie wielbłąda: ``camel_husk_saddle``
+
