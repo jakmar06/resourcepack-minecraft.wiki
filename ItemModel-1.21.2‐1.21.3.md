@@ -1,1 +1,1 @@
- 
+ # Poradnik aktualnie jest niedostępny!
