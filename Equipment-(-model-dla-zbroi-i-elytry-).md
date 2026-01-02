@@ -103,6 +103,30 @@ Każdy element zbroi nadajesz osobną komendą:
 /minecraft:give <nick> minecraft:item[equippable={asset_id: "twoj_namespace:przykladowa_nazwa", slot: "feet"}]
 ```
 
+### 2. Z itemedit
+```yaml
+1.1 Hełm:
+/ie equipment model twoj_namespace:przykladowa_nazwa
+/ie equipment slot head
+
+1.2 Napierśnik:
+/ie equipment model twoj_namespace:przykladowa_nazwa
+/ie equipment slot chest
+
+1.3 Nogawice 
+/ie equipment model twoj_namespace:przykladowa_nazwa
+/ie equipment slot legs
+
+1.4 Buty
+/ie equipment model twoj_namespace:przykladowa_nazwa
+/ie equipment slot feet
+
+
+
+
+
+```
+
 📌 `asset_id` musi **idealnie** zgadzać się z nazwą pliku `.json`
 
 ---
