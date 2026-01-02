@@ -61,14 +61,14 @@ Umieść textury w niżej wymienionej ścieżce:
 3. Nogawice: /minecraft:give <nick> minecraft:item[equippable={asset_id: "twoja_nazwa:przykladowa_nazwa", slot: "legs"}]
 4. Buty: /minecraft:give <nick> minecraft:item[equippable={asset_id: "twoja_nazwa:przykladowa_nazwa", slot: "feet"}]
 
-# 📖 Jak zrobić custom model **dla zbroi** bez optifine?
+# 📖 Jak zrobić custom model **dla elytry** bez optifine?
 
 Dobra wiadomość – to jest **bardzo proste**, zrobisz to w **maksymalnie 5 minut**, a co najważniejsze – **nie potrzebujesz do tego żadnego pluginu**!  
 > ⚠️ Działa to tylko powyżej wersji 1.21.2!
 
 ---
 
-## 🖌️ Krok 1: Stwórz własne tekstury dla zbroi
+## 🖌️ Krok 1: Stwórz własne tekstury dla elytry
 
 Zalecane jest użycie programu blockbench, poniżej załączam film jak taki model stworzyć i zapisać:
 
@@ -84,17 +84,17 @@ Umieść textury w niżej wymienionej ścieżce:
         └── 📁textures
             └── 📁entity
                 └── 📁equipment
-                    └── 📁humanoid/humanoid_leggings
-                        └── 🧮przykladowa_nazwa.png
+                    └── 📁wings
+                        └── 🧮przykladowa_nazwa_elytra.png
 ```
-## 📂 Krok 3: Utwórz twoją zbroje ( stwórz plik przykladowa_nazwa.png )
+## 📂 Krok 3: Utwórz twoją elytre ( stwórz plik przykladowa_nazwa_elytra.png )
 
 1. Przejdź do niżej wymienionej ścieżki:
 ```yaml
 📁twój_resourcepack
 └── 📁assets
     └── 📁twoja_nazwa
-        └── 📑przykladowa_nazwa.png
+        └── 📑przykladowa_nazwa_elytra.png
 ```
 
 2. Wklej niżej wymienioną zawartość:
@@ -104,7 +104,7 @@ Umieść textury w niżej wymienionej ścieżce:
     "layers": {
         "wings": [
             {
-                "texture": "jakmar:example_elytra"
+                "texture": "twoja_nazwa:przykladowa_nazwa_elytra"
             }
         ]
     }
