@@ -1,1 +1,118 @@
- 
+# 📖 Jak zrobić custom model **dla zbroi** bez optifine?
+
+Dobra wiadomość – to jest **bardzo proste**, zrobisz to w **maksymalnie 5 minut**, a co najważniejsze – **nie potrzebujesz do tego żadnego pluginu**!  
+> ⚠️ Działa to tylko powyżej wersji 1.21.2!
+
+---
+
+## 🖌️ Krok 1: Stwórz własne tekstury dla zbroi
+
+Zalecane jest użycie programu blockbench, poniżej załączam film jak taki model stworzyć i zapisać:
+
+https://github.com/user-attachments/assets/190b7e08-cbb5-4938-9150-fe5ed7b34601
+
+## 📂 Krok 2: Dodaj tekstury do Resource Packa
+
+Umieść textury w niżej wymienionej ścieżce:
+```yaml
+📁twój_resourcepack
+└── 📁assets
+    └── 📁twoja_nazwa
+        └── 📁textures
+            └── 📁entity
+                └── 📁equipment
+                    └── 📁humanoid/humanoid_leggings
+                        └── 🧮przykladowa_nazwa.png
+```
+## 📂 Krok 3: Utwórz twoją zbroje ( stwórz plik przykladowa_nazwa.png )
+
+1. Przejdź do niżej wymienionej ścieżki:
+```yaml
+📁twój_resourcepack
+└── 📁assets
+    └── 📁twoja_nazwa
+        └── 📑przykladowa_nazwa.png
+```
+
+2. Wklej niżej wymienioną zawartość:
+
+```
+{
+  "layers": {
+    "humanoid": [
+      {
+        "texture": "twoja_nazwa:przykladowa_nazwa"
+      }
+    ],
+    "humanoid_leggings": [
+      {
+        "texture": "twoja_nazwa:przykladowa_nazwa"
+      }
+    ]
+  }
+}
+```
+
+## 4. Jak nadać graczowi zbroje?
+
+# Bez itemedit (komenda z minecraft):
+1. Hełm: /minecraft:give <nick> minecraft:item[equippable={asset_id: "twoja_nazwa:przykladowa_nazwa", slot: "head"}]
+2. Napierśnik: /minecraft:give <nick> minecraft:item[equippable={asset_id: "twoja_nazwa:przykladowa_nazwa", slot: "chest"}]
+3. Nogawice: /minecraft:give <nick> minecraft:item[equippable={asset_id: "twoja_nazwa:przykladowa_nazwa", slot: "legs"}]
+4. Buty: /minecraft:give <nick> minecraft:item[equippable={asset_id: "twoja_nazwa:przykladowa_nazwa", slot: "feet"}]
+
+# 📖 Jak zrobić custom model **dla zbroi** bez optifine?
+
+Dobra wiadomość – to jest **bardzo proste**, zrobisz to w **maksymalnie 5 minut**, a co najważniejsze – **nie potrzebujesz do tego żadnego pluginu**!  
+> ⚠️ Działa to tylko powyżej wersji 1.21.2!
+
+---
+
+## 🖌️ Krok 1: Stwórz własne tekstury dla zbroi
+
+Zalecane jest użycie programu blockbench, poniżej załączam film jak taki model stworzyć i zapisać:
+
+https://github.com/user-attachments/assets/190b7e08-cbb5-4938-9150-fe5ed7b34601
+
+## 📂 Krok 2: Dodaj tekstury do Resource Packa
+
+Umieść textury w niżej wymienionej ścieżce:
+```yaml
+📁twój_resourcepack
+└── 📁assets
+    └── 📁twoja_nazwa
+        └── 📁textures
+            └── 📁entity
+                └── 📁equipment
+                    └── 📁humanoid/humanoid_leggings
+                        └── 🧮przykladowa_nazwa.png
+```
+## 📂 Krok 3: Utwórz twoją zbroje ( stwórz plik przykladowa_nazwa.png )
+
+1. Przejdź do niżej wymienionej ścieżki:
+```yaml
+📁twój_resourcepack
+└── 📁assets
+    └── 📁twoja_nazwa
+        └── 📑przykladowa_nazwa.png
+```
+
+2. Wklej niżej wymienioną zawartość:
+
+```
+{
+    "layers": {
+        "wings": [
+            {
+                "texture": "jakmar:example_elytra"
+            }
+        ]
+    }
+}
+```
+
+## 4. Jak nadać graczowi zbroje?
+
+# Bez itemedit (komenda z minecraft):
+2. Elytra: /minecraft:give <nick> minecraft:elytra[equippable={asset_id: "twoja_nazwa:przykladowa_nazwa_elytra", slot: "chest"}]
+
