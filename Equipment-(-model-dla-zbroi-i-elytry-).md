@@ -46,17 +46,15 @@ Gotową teksturę umieść **dokładnie w poniższej ścieżce**:
 
 W tym kroku tworzysz **plik definicji**, który łączy teksturę z itemem.
 
-### 1. Przejdź do ścieżki:
+### 1. Przejdź do ścieżki i utwórz plik:
 
 ```yaml
 📁twój_resourcepack
 └── 📁assets
     └── 📁twoja_nazwa
-        └── 📑przykladowa_nazwa.json
+        └── 📁equipment
+            └── 📑przykladowa_nazwa.json
 ```
-
-*(Tak – plik znajduje się bezpośrednio w folderze namespace)*
-
 ---
 
 ### 2. Wklej poniższą zawartość:
@@ -150,13 +148,14 @@ Teksturę umieść w dokładnie tej lokalizacji:
 
 ## 📂 Krok 3: Utwórz definicję elytry (plik `.json`)
 
-### 1. Przejdź do ścieżki:
+### 1. Przejdź do ścieżki i utwórz plik:
 
 ```yaml
 📁twój_resourcepack
 └── 📁assets
     └── 📁twoja_nazwa
-        └── 📑przykladowa_nazwa_elytra.json
+        └── 📁equipment
+            └── 📑przykladowa_elytra.json
 ```
 
 ---
