@@ -186,4 +186,7 @@ Teksturę umieść w dokładnie tej lokalizacji:
 /minecraft:give <nick> minecraft:elytra[equippable={asset_id: "twoja_nazwa:przykladowa_nazwa_elytra", slot: "chest"}]
 ```
 
+# ✨ Ciekawostka
+
+Dla layera elytry można również dodać layer zbroi, co pozwoli na połączenie elytry z np netherite napierśnikiem :)
 
