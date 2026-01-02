@@ -29,7 +29,7 @@ Gotową teksturę umieść **dokładnie w poniższej ścieżce**:
 ```yaml
 📁twój_resourcepack
 └── 📁assets
-    └── 📁twoja_nazwa
+    └── 📁twoj_namespace
         └── 📁textures
             └── 📁entity
                 └── 📁equipment
@@ -37,7 +37,7 @@ Gotową teksturę umieść **dokładnie w poniższej ścieżce**:
                         └── 🧮przykladowa_nazwa.png
 ```
 
-📌 `twoja_nazwa` to namespace Twojego resource packa
+📌 `twoj_namespace` to namespace Twojego resource packa
 📌 `przykladowa_nazwa.png` to tekstura Twojej zbroi
 
 ---
@@ -51,7 +51,7 @@ W tym kroku tworzysz **plik definicji**, który łączy teksturę z itemem.
 ```yaml
 📁twój_resourcepack
 └── 📁assets
-    └── 📁twoja_nazwa
+    └── 📁twoj_namespace
         └── 📁equipment
             └── 📑przykladowa_nazwa.json
 ```
@@ -64,12 +64,12 @@ W tym kroku tworzysz **plik definicji**, który łączy teksturę z itemem.
   "layers": {
     "humanoid": [
       {
-        "texture": "twoja_nazwa:przykladowa_nazwa"
+        "texture": "twoj_namespace:przykladowa_nazwa"
       }
     ],
     "humanoid_leggings": [
       {
-        "texture": "twoja_nazwa:przykladowa_nazwa"
+        "texture": "twoj_namespace:przykladowa_nazwa"
       }
     ]
   }
@@ -91,16 +91,16 @@ Każdy element zbroi nadajesz osobną komendą:
 
 ```yaml
 1.1 Hełm:
-/minecraft:give <nick> minecraft:item[equippable={asset_id: "twoja_nazwa:przykladowa_nazwa", slot: "head"}]
+/minecraft:give <nick> minecraft:item[equippable={asset_id: "twoj_namespace:przykladowa_nazwa", slot: "head"}]
 
 1.2 Napierśnik:
-/minecraft:give <nick> minecraft:item[equippable={asset_id: "twoja_nazwa:przykladowa_nazwa", slot: "chest"}]
+/minecraft:give <nick> minecraft:item[equippable={asset_id: "twoj_namespace:przykladowa_nazwa", slot: "chest"}]
 
 1.3 Nogawice:
-/minecraft:give <nick> minecraft:item[equippable={asset_id: "twoja_nazwa:przykladowa_nazwa", slot: "legs"}]
+/minecraft:give <nick> minecraft:item[equippable={asset_id: "twoj_namespace:przykladowa_nazwa", slot: "legs"}]
 
 1.4 Buty:
-/minecraft:give <nick> minecraft:item[equippable={asset_id: "twoja_nazwa:przykladowa_nazwa", slot: "feet"}]
+/minecraft:give <nick> minecraft:item[equippable={asset_id: "twoj_namespace:przykladowa_nazwa", slot: "feet"}]
 ```
 
 📌 `asset_id` musi **idealnie** zgadzać się z nazwą pliku `.json`
@@ -136,7 +136,7 @@ Teksturę umieść w dokładnie tej lokalizacji:
 ```yaml
 📁twój_resourcepack
 └── 📁assets
-    └── 📁twoja_nazwa
+    └── 📁twoj_namespace
         └── 📁textures
             └── 📁entity
                 └── 📁equipment
@@ -153,9 +153,9 @@ Teksturę umieść w dokładnie tej lokalizacji:
 ```yaml
 📁twój_resourcepack
 └── 📁assets
-    └── 📁twoja_nazwa
+    └── 📁twoj_namespace
         └── 📁equipment
-            └── 📑przykladowa_elytra.json
+            └── 📑przykladowa_nazwa_elytra.json
 ```
 
 ---
@@ -167,7 +167,7 @@ Teksturę umieść w dokładnie tej lokalizacji:
     "layers": {
         "wings": [
             {
-                "texture": "twoja_nazwa:przykladowa_nazwa_elytra"
+                "texture": "twoj_namespace:przykladowa_nazwa_elytra"
             }
         ]
     }
@@ -183,7 +183,7 @@ Teksturę umieść w dokładnie tej lokalizacji:
 ### 1. Bez ItemEdit (komenda Minecraft):
 
 ```yaml
-/minecraft:give <nick> minecraft:elytra[equippable={asset_id: "twoja_nazwa:przykladowa_nazwa_elytra", slot: "chest"}]
+/minecraft:give <nick> minecraft:elytra[equippable={asset_id: "twoj_namespace:przykladowa_nazwa_elytra", slot: "chest"}]
 ```
 
 # ✨ Ciekawostka
