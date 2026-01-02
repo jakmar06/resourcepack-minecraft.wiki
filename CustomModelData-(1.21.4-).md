@@ -1,1 +1,1 @@
- das
+# Poradnik aktualnie jest niedostępny!
