@@ -52,7 +52,7 @@ W tym kroku tworzysz **plik definicji**, który łączy teksturę z itemem.
 📁twój_resourcepack
 └── 📁assets
     └── 📁twoja_nazwa
-        └── 📑przykladowa_nazwa.png
+        └── 📑przykladowa_nazwa.json
 ```
 
 *(Tak – plik znajduje się bezpośrednio w folderze namespace)*
@@ -61,7 +61,7 @@ W tym kroku tworzysz **plik definicji**, który łączy teksturę z itemem.
 
 ### 2. Wklej poniższą zawartość:
 
-```
+```json
 {
   "layers": {
     "humanoid": [
@@ -91,7 +91,7 @@ W tym kroku tworzysz **plik definicji**, który łączy teksturę z itemem.
 
 Każdy element zbroi nadajesz osobną komendą:
 
-```
+```yaml
 1.1 Hełm:
 /minecraft:give <nick> minecraft:item[equippable={asset_id: "twoja_nazwa:przykladowa_nazwa", slot: "head"}]
 
@@ -156,14 +156,14 @@ Teksturę umieść w dokładnie tej lokalizacji:
 📁twój_resourcepack
 └── 📁assets
     └── 📁twoja_nazwa
-        └── 📑przykladowa_nazwa_elytra.png
+        └── 📑przykladowa_nazwa_elytra.json
 ```
 
 ---
 
 ### 2. Wklej poniższą zawartość:
 
-```
+```json
 {
     "layers": {
         "wings": [
@@ -183,7 +183,7 @@ Teksturę umieść w dokładnie tej lokalizacji:
 
 ### 1. Bez ItemEdit (komenda Minecraft):
 
-```
+```yaml
 /minecraft:give <nick> minecraft:elytra[equippable={asset_id: "twoja_nazwa:przykladowa_nazwa_elytra", slot: "chest"}]
 ```
 
