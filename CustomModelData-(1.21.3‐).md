@@ -1,1 +1,1 @@
-ad
+# Poradnik aktualnie jest niedostępny!
