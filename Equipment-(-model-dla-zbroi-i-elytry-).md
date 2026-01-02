@@ -188,9 +188,9 @@ Teksturę umieść w dokładnie tej lokalizacji:
 
 # ✨ Inne Informacje 
 
-# 1. Dla layera elytry można również dodać layer zbroi, co pozwoli na połączenie elytry z np netherite napierśnikiem :)
+## 1. Dla layera elytry można również dodać layer zbroi, co pozwoli na połączenie elytry z np netherite napierśnikiem :)
 
-# 2. Inne możliwe compomenty:
+## 2. Inne możliwe compomenty:
 
 
 2.1 Zbroja dla happy ghasta: ``happy_ghast_body``
