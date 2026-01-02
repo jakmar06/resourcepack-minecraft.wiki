@@ -9,7 +9,9 @@ Dobra wiadomość – to jest **bardzo proste**, zrobisz to w **maksymalnie 5 mi
 
 Zalecane jest użycie programu blockbench, poniżej załączam film jak taki model stworzyć i zapisać:
 
-https://github.com/user-attachments/assets/190b7e08-cbb5-4938-9150-fe5ed7b34601
+
+https://github.com/user-attachments/assets/1bf678ca-3d2b-409c-a69e-c3fde629cd22
+
 
 ## 📂 Krok 2: Dodaj tekstury do Resource Packa
 
@@ -74,7 +76,7 @@ Dobra wiadomość – to jest **bardzo proste**, zrobisz to w **maksymalnie 5 mi
 
 Zalecane jest użycie programu blockbench, poniżej załączam film jak taki model stworzyć i zapisać:
 
-https://github.com/user-attachments/assets/190b7e08-cbb5-4938-9150-fe5ed7b34601
+https://github.com/user-attachments/assets/cf264b28-3495-4b35-b3ac-728bcf61b203
 
 ## 📂 Krok 2: Dodaj tekstury do Resource Packa
 
