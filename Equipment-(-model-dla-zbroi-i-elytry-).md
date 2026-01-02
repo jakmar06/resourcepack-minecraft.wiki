@@ -188,5 +188,5 @@ Teksturę umieść w dokładnie tej lokalizacji:
 
 # ✨ Ciekawostka
 
-Dla layera elytry można również dodać layer zbroi, co pozwoli na połączenie elytry z np netherite napierśnikiem :)
+Dla layera elytry można również dodać layer zbroji, co pozwoli na połączenie elytry z np netherite napierśnikiem :)
 
