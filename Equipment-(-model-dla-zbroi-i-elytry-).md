@@ -193,7 +193,7 @@ Teksturę umieść w dokładnie tej lokalizacji:
 # 2. Inne możliwe compomenty:
 
 
-2.1 Zbroja dla happy ghasta: happy_ghast_body
+2.1 Zbroja dla happy ghasta: ``happy_ghast_body``
 
 2.2 Zbroja dla łodzika: ``nautilus_body``
 
