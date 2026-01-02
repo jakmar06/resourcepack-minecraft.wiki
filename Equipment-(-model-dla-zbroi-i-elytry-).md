@@ -185,6 +185,11 @@ Teksturę umieść w dokładnie tej lokalizacji:
 ```yaml
 /minecraft:give <nick> minecraft:elytra[equippable={asset_id: "twoj_namespace:przykladowa_nazwa_elytra", slot: "chest"}]
 ```
+### 2. Z itemedit
+```yaml
+/ie equipment model twoj_namespace:przykladowa_nazwa_elytra
+/ie equipment slot chest
+```
 
 # ✨ Inne Informacje 
 
