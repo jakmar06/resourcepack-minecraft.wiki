@@ -113,18 +113,13 @@ Każdy element zbroi nadajesz osobną komendą:
 /ie equipment model twoj_namespace:przykladowa_nazwa
 /ie equipment slot chest
 
-1.3 Nogawice 
+1.3 Nogawice: 
 /ie equipment model twoj_namespace:przykladowa_nazwa
 /ie equipment slot legs
 
-1.4 Buty
+1.4 Buty:
 /ie equipment model twoj_namespace:przykladowa_nazwa
 /ie equipment slot feet
-
-
-
-
-
 ```
 
 📌 `asset_id` musi **idealnie** zgadzać się z nazwą pliku `.json`
