@@ -1,21 +1,31 @@
-# 📖 Jak zrobić custom model **dla zbroi** bez optifine?
+# 📖 Jak zrobić custom model **dla zbroi** bez OptiFine?
 
-Dobra wiadomość – to jest **bardzo proste**, zrobisz to w **maksymalnie 5 minut**, a co najważniejsze – **nie potrzebujesz do tego żadnego pluginu**!  
-> ⚠️ Działa to tylko powyżej wersji 1.21.2!
+Dobra wiadomość — cały proces jest **prosty i szybki**. W praktyce zajmie Ci **maksymalnie 5 minut**, a co najważniejsze:
+**nie potrzebujesz OptiFine ani żadnych pluginów**.
+
+> ⚠️ Rozwiązanie działa **wyłącznie od wersji Minecraft 1.21.2 wzwyż** (nowy system `equippable`).
 
 ---
 
-## 🖌️ Krok 1: Stwórz własne tekstury dla zbroi
+## 🖌️ Krok 1: Przygotuj własne tekstury zbroi
 
-Zalecane jest użycie programu blockbench, poniżej załączam film jak taki model stworzyć i zapisać:
+Na początek musisz stworzyć **teksturę/model zbroi**.
+Najlepiej zrobić to w programie **Blockbench**.
 
+Poniżej znajduje się film pokazujący, jak:
 
-https://github.com/user-attachments/assets/1bf678ca-3d2b-409c-a69e-c3fde629cd22
+* stworzyć model,
+* poprawnie go zapisać,
+* przygotować plik pod resource packa.
 
+[https://github.com/user-attachments/assets/1bf678ca-3d2b-409c-a69e-c3fde629cd22](https://github.com/user-attachments/assets/1bf678ca-3d2b-409c-a69e-c3fde629cd22)
+
+---
 
 ## 📂 Krok 2: Dodaj tekstury do Resource Packa
 
-Umieść textury w niżej wymienionej ścieżce:
+Gotową teksturę umieść **dokładnie w poniższej ścieżce**:
+
 ```yaml
 📁twój_resourcepack
 └── 📁assets
@@ -26,9 +36,18 @@ Umieść textury w niżej wymienionej ścieżce:
                     └── 📁humanoid/humanoid_leggings
                         └── 🧮przykladowa_nazwa.png
 ```
-## 📂 Krok 3: Utwórz twoją zbroje ( stwórz plik przykladowa_nazwa.png )
 
-1. Przejdź do niżej wymienionej ścieżki:
+📌 `twoja_nazwa` to namespace Twojego resource packa
+📌 `przykladowa_nazwa.png` to tekstura Twojej zbroi
+
+---
+
+## 📂 Krok 3: Utwórz definicję zbroi (plik `.json`)
+
+W tym kroku tworzysz **plik definicji**, który łączy teksturę z itemem.
+
+### 1. Przejdź do ścieżki:
+
 ```yaml
 📁twój_resourcepack
 └── 📁assets
@@ -36,7 +55,11 @@ Umieść textury w niżej wymienionej ścieżce:
         └── 📑przykladowa_nazwa.png
 ```
 
-2. Wklej niżej wymienioną zawartość:
+*(Tak – plik znajduje się bezpośrednio w folderze namespace)*
+
+---
+
+### 2. Wklej poniższą zawartość:
 
 ```
 {
@@ -55,32 +78,63 @@ Umieść textury w niżej wymienionej ścieżce:
 }
 ```
 
-## 4. Jak nadać graczowi zbroje?
+📌 Ten plik definiuje, jak tekstura ma być używana:
 
-# 1.Bez itemedit (komenda z minecraft):
-```
-1.1 Hełm: /minecraft:give <nick> minecraft:item[equippable={asset_id: "twoja_nazwa:przykladowa_nazwa", slot: "head"}]
-1.2 Napierśnik: /minecraft:give <nick> minecraft:item[equippable={asset_id: "twoja_nazwa:przykladowa_nazwa", slot: "chest"}]
-1.3 Nogawice: /minecraft:give <nick> minecraft:item[equippable={asset_id: "twoja_nazwa:przykladowa_nazwa", slot: "legs"}]
-1.4 Buty: /minecraft:give <nick> minecraft:item[equippable={asset_id: "twoja_nazwa:przykladowa_nazwa", slot: "feet"}]
-```
-
-# 📖 Jak zrobić custom model **dla elytry** bez optifine?
-
-Dobra wiadomość – to jest **bardzo proste**, zrobisz to w **maksymalnie 5 minut**, a co najważniejsze – **nie potrzebujesz do tego żadnego pluginu**!  
-> ⚠️ Działa to tylko powyżej wersji 1.21.2!
+* `humanoid` → hełm, klata, buty
+* `humanoid_leggings` → nogawice
 
 ---
 
-## 🖌️ Krok 1: Stwórz własne tekstury dla elytry
+## 🎮 Krok 4: Nadanie graczowi zbroi
 
-Zalecane jest użycie programu blockbench, poniżej załączam film jak taki model stworzyć i zapisać:
+### 1. Bez ItemEdit (czyste komendy Minecraft)
 
-https://github.com/user-attachments/assets/cf264b28-3495-4b35-b3ac-728bcf61b203
+Każdy element zbroi nadajesz osobną komendą:
 
-## 📂 Krok 2: Dodaj tekstury do Resource Packa
+```
+1.1 Hełm:
+/minecraft:give <nick> minecraft:item[equippable={asset_id: "twoja_nazwa:przykladowa_nazwa", slot: "head"}]
 
-Umieść textury w niżej wymienionej ścieżce:
+1.2 Napierśnik:
+/minecraft:give <nick> minecraft:item[equippable={asset_id: "twoja_nazwa:przykladowa_nazwa", slot: "chest"}]
+
+1.3 Nogawice:
+/minecraft:give <nick> minecraft:item[equippable={asset_id: "twoja_nazwa:przykladowa_nazwa", slot: "legs"}]
+
+1.4 Buty:
+/minecraft:give <nick> minecraft:item[equippable={asset_id: "twoja_nazwa:przykladowa_nazwa", slot: "feet"}]
+```
+
+📌 `asset_id` musi **idealnie** zgadzać się z nazwą pliku `.json`
+
+---
+
+---
+
+# 📖 Jak zrobić custom model **dla elytry** bez OptiFine?
+
+Proces jest **niemal identyczny** jak przy zbroi.
+Również:
+
+* bez OptiFine,
+* bez pluginów,
+* tylko **Minecraft 1.21.2+**.
+
+---
+
+## 🖌️ Krok 1: Stwórz teksturę elytry
+
+Ponownie zalecany jest **Blockbench**.
+Poniższy film pokazuje tworzenie i zapis modelu elytry:
+
+[https://github.com/user-attachments/assets/cf264b28-3495-4b35-b3ac-728bcf61b203](https://github.com/user-attachments/assets/cf264b28-3495-4b35-b3ac-728bcf61b203)
+
+---
+
+## 📂 Krok 2: Dodaj teksturę elytry do Resource Packa
+
+Teksturę umieść w dokładnie tej lokalizacji:
+
 ```yaml
 📁twój_resourcepack
 └── 📁assets
@@ -91,9 +145,13 @@ Umieść textury w niżej wymienionej ścieżce:
                     └── 📁wings
                         └── 🧮przykladowa_nazwa_elytra.png
 ```
-## 📂 Krok 3: Utwórz twoją elytre ( stwórz plik przykladowa_nazwa_elytra.png )
 
-1. Przejdź do niżej wymienionej ścieżki:
+---
+
+## 📂 Krok 3: Utwórz definicję elytry (plik `.json`)
+
+### 1. Przejdź do ścieżki:
+
 ```yaml
 📁twój_resourcepack
 └── 📁assets
@@ -101,7 +159,9 @@ Umieść textury w niżej wymienionej ścieżce:
         └── 📑przykladowa_nazwa_elytra.png
 ```
 
-2. Wklej niżej wymienioną zawartość:
+---
+
+### 2. Wklej poniższą zawartość:
 
 ```
 {
@@ -115,8 +175,16 @@ Umieść textury w niżej wymienionej ścieżce:
 }
 ```
 
-## 4. Jak nadać graczowi zbroje?
+📌 `wings` odpowiada wyłącznie za model elytry
 
-# 1.Bez itemedit (komenda z minecraft):
-1.1 Elytra: /minecraft:give <nick> minecraft:elytra[equippable={asset_id: "twoja_nazwa:przykladowa_nazwa_elytra", slot: "chest"}]
+---
+
+## 🎮 Krok 4: Nadanie elytry graczowi
+
+### 1. Bez ItemEdit (komenda Minecraft):
+
+```
+/minecraft:give <nick> minecraft:elytra[equippable={asset_id: "twoja_nazwa:przykladowa_nazwa_elytra", slot: "chest"}]
+```
+
 
