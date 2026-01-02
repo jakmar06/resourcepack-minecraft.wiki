@@ -56,10 +56,12 @@ Umieść textury w niżej wymienionej ścieżce:
 ## 4. Jak nadać graczowi zbroje?
 
 # 1.Bez itemedit (komenda z minecraft):
+```
 1.1 Hełm: /minecraft:give <nick> minecraft:item[equippable={asset_id: "twoja_nazwa:przykladowa_nazwa", slot: "head"}]
 1.2 Napierśnik: /minecraft:give <nick> minecraft:item[equippable={asset_id: "twoja_nazwa:przykladowa_nazwa", slot: "chest"}]
 1.3 Nogawice: /minecraft:give <nick> minecraft:item[equippable={asset_id: "twoja_nazwa:przykladowa_nazwa", slot: "legs"}]
 1.4 Buty: /minecraft:give <nick> minecraft:item[equippable={asset_id: "twoja_nazwa:przykladowa_nazwa", slot: "feet"}]
+```
 
 # 📖 Jak zrobić custom model **dla elytry** bez optifine?
 
